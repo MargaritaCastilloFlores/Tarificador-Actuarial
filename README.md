@@ -26,4 +26,8 @@ Para cada uno de los seguros, se implementaron tres enfoques distintos para calc
 2.  **Valores Conmutados:** Cálculo simplificado mediante fórmulas actuariales utilizando los valores conmutados (ej. \(D_x\), \(M_x\), \(R_x\)) y `BUSCARV`.
 3.  **Automatización con VBA:** Creación de macros en VBA para calcular las primas (ej. `=Seguro_Vitalicio(edad, SA)`).
 
+![Tabla de Mortalidad](tabla_mortalidad.png)
 
+![Vista del Seguro Vitalicio](seguro_vitalicio.png)
+
+![Cálculo por Edad](vitalicio_por_edad.png)
