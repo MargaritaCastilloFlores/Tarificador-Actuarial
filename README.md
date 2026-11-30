@@ -41,3 +41,6 @@ Para cada uno de los seguros, se implementaron tres enfoques distintos para calc
 
 <h3>Tabla de mortalidad</h3>
 <img src="tabla_mortalidad.png" alt="Tabla de mortalidad utilizada en el proyecto" width="700">
+
+## Objetivos de aprendizaje
+Aplicar conceptos de matemáticas actuariales al cálculo de seguros de vida, utilizando Excel y VBA para implementar, automatizar y validar distintos procedimientos de cálculo de primas.
