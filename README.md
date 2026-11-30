@@ -1,4 +1,4 @@
-# Calculadora Actuarial de Seguros de Vida
+# Tarificador de Seguros de Vida: Cálculo de Primas Netas Únicas
 Este es un **proyecto académico desarrollado en equipo**.
 
 ## Descripción del Proyecto
