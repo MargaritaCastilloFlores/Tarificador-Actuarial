@@ -6,7 +6,7 @@ Este proyecto consiste en un **tarificador actuarial** desarrollado en Excel y a
 
 También incorpora el cálculo del segundo momento, la varianza y la desviación estándar del valor del seguro, así como una tabla de primas para distintas edades del asegurado.
 
-## Mi contribución
+## Mi contribución al Proyecto
 *   Desarrollo del modelo de cálculo del seguro dotal puro.
 *   Revisión y validación de los resultados de las seis modalidades de seguros, verificando la consistencia entre los tres métodos de cálculo.
 *   Coordinación del equipo, organización y distribución de actividades, propuesta de mejoras y seguimiento del desarrollo del proyecto.
@@ -44,3 +44,12 @@ Para cada uno de los seguros, se implementaron tres enfoques distintos para calc
 
 ## Objetivos de aprendizaje
 Aplicar conceptos de matemáticas actuariales al cálculo de seguros de vida, utilizando Excel y VBA para implementar, automatizar y validar distintos procedimientos de cálculo de primas.
+
+Autores:
+* Margarita Castillo
+* Luis López
+* Alexander Marcos
+* Sofía Sanjuanero
+* Abigail Zavaleta
+<img width="104" height="176" alt="image" src="https://github.com/user-attachments/assets/f5d728be-fd67-45f8-beac-ac3d5f80d30e" />
+
