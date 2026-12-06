@@ -31,7 +31,7 @@ Para cada uno de los seguros, se implementaron tres enfoques distintos para calc
 <h3>Seguro vitalicio</h3>
 <img src="seguro_vitalicio.png" alt="Hoja de cálculo del seguro vitalicio" width="700">
 
-<br><br> <!-- Esto añade un poco de espacio entre imágenes -->
+<br><br> <!
 
 <h3>Tabla de primas por edades</h3>
 <em>Segundo momento, varianza y desviación estándar</em>
