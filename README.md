@@ -25,7 +25,8 @@ Para cada uno de los seguros, se implementaron tres enfoques distintos para calc
 1.  **Flujos de Efectivo (Manual):** Construcción de tablas de flujos año por año. Se utilizaron funciones como `BUSCARV`, `SI` y `SI.ERROR` para extraer las probabilidades de supervivencia y muerte de la tabla de mortalidad, respetando el límite máximo de edad de 100 años.
 2.  **Valores Conmutados:** Cálculo simplificado mediante fórmulas actuariales utilizando los valores conmutados (ej. \(D_x\), \(M_x\), \(R_x\)) y `BUSCARV`.
 3.  **Automatización con VBA:** Creación de macros en VBA para calcular las primas (ej. `=Seguro_Vitalicio(edad, SA)`).
-<h2>Capturas del proyecto</h2>
+   
+<h2>Capturas del Proyecto</h2>
 
 <h3>Seguro vitalicio</h3>
 <img src="seguro_vitalicio.png" alt="Hoja de cálculo del seguro vitalicio" width="700">
@@ -46,10 +47,6 @@ Para cada uno de los seguros, se implementaron tres enfoques distintos para calc
 
 ## Objetivos de aprendizaje
 Aplicar conceptos de matemáticas actuariales al cálculo de seguros de vida, utilizando Excel y VBA para implementar, automatizar y validar distintos procedimientos de cálculo de primas.
-
-<br>
-
-<img width="104" height="176" alt="image" src="https://github.com/user-attachments/assets/f5d728be-fd67-45f8-beac-ac3d5f80d30e" />
 
 <br><br>
 
