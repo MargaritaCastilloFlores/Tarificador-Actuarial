@@ -5,7 +5,7 @@ Este es un **proyecto académico desarrollado en equipo**.
 Este proyecto consiste en un **tarificador actuarial** desarrollado en Excel y automatizada con macros de VBA. El objetivo principal fue calcular la **Prima Neta Única (PNU)** de diversas modalidades de seguros de vida a partir de una tabla de mortalidad, implementando un sistema de **triple validación** para garantizar la exactitud de cada modelo.
 
 También incorpora el cálculo del segundo momento, la varianza y la desviación estándar del valor del seguro, así como una tabla de primas para distintas edades del asegurado.
-
+ 
 ## Mi contribución al Proyecto
 *   Desarrollo del modelo de cálculo del seguro dotal puro.
 *   Revisión y validación de los resultados de las seis modalidades de seguros, verificando la consistencia entre los tres métodos de cálculo.
