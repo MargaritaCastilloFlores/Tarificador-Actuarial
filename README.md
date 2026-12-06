@@ -37,7 +37,7 @@ Para cada uno de los seguros, se implementaron tres enfoques distintos para calc
 <em>Segundo momento, varianza y desviación estándar</em>
 <img src="tabla_edades.png" alt="Tabla de primas netas únicas por edades" width="700">
 
-<br><br>
+<br><br> <!
 
 <h3>Tabla de mortalidad</h3>
 <img src="tabla_mortalidad.png" alt="Tabla de mortalidad utilizada en el proyecto" width="700">
