@@ -45,7 +45,6 @@ Para cada uno de los seguros, se implementaron tres enfoques distintos para calc
 ## Objetivos de aprendizaje
 Aplicar conceptos de matemáticas actuariales al cálculo de seguros de vida, utilizando Excel y VBA para implementar, automatizar y validar distintos procedimientos de cálculo de primas.
 
-
 <img width="104" height="176" alt="image" src="https://github.com/user-attachments/assets/f5d728be-fd67-45f8-beac-ac3d5f80d30e" />
 
 Autores:
